@@ -1,0 +1,12 @@
+{
+  "requests": 20,
+  "concurrency": 5,
+  "success_rate": 1.0,
+  "rps": 38.8,
+  "latency_ms_avg": 127.06,
+  "latency_ms_p50": 85.91,
+  "latency_ms_p95": 257.31,
+  "status_codes": {
+    "200": 20
+  }
+}

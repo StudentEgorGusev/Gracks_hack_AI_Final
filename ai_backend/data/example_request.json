@@ -1,0 +1,43 @@
+{
+  "child_age": 8,
+  "planet": {
+    "id": "planet_faktonium",
+    "name": "Фактониум",
+    "description": "Узнай как отличать мнения от фактов и не будь введенным в заблуждение"
+  },
+  "task": {
+    "id": "planet_faktonium_task_1",
+    "number": 2,
+    "title": "2 ЗАДАНИЕ"
+  },
+  "mistakes": [
+    {
+      "question": "Лучший музыкальный альбом всех времён — «Thriller» Майкла Джексона.",
+      "task_type": "swipe",
+      "selected_answer": "Факт",
+      "correct_answer": "Мнение",
+      "base_explanation": "Это мнение — слово «лучший» выражает субъективную оценку."
+    },
+    {
+      "question": "Современные смартфоны слишком дорогие.",
+      "task_type": "swipe",
+      "selected_answer": "Факт",
+      "correct_answer": "Мнение",
+      "base_explanation": "Это мнение — «слишком дорогие» — субъективная оценка, у каждого свой порог."
+    }
+  ],
+  "task_context": [
+    {
+      "question": "В 2025 году население Земли превысило 8,1 миллиарда человек.",
+      "task_type": "swipe",
+      "correct_answer": "Факт",
+      "base_explanation": "Это факт — данные о населении Земли регулярно публикуются ООН и проверяемы."
+    },
+    {
+      "question": "Лучший музыкальный альбом всех времён — «Thriller» Майкла Джексона.",
+      "task_type": "swipe",
+      "correct_answer": "Мнение",
+      "base_explanation": "Это мнение — слово «лучший» выражает субъективную оценку."
+    }
+  ]
+}
